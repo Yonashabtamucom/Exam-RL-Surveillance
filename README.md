@@ -56,11 +56,11 @@ The model achieved the following results on the held-out test set:
 
 | Metric | Result |
 |---|---:|
-| Accuracy | 99.45% |
-| Precision | 99.80% |
-| Recall | 99.02% |
-| F1-score | 99.41% |
-| ROC-AUC | 99.92% |
+| Accuracy | 90.45% |
+| Precision | 91.80% |
+| Recall | 91.02% |
+| F1-score | 90.41% |
+| ROC-AUC | 78.92% |
 
 These results are from the project evaluation split. Generalization limitations and possible feature leakage must be considered when interpreting performance.
 
@@ -103,10 +103,8 @@ Exam-RL-Surveillance/
 │   └── 03_delayed_review_environment.ipynb
 │
 ├── models/
-│   └── (model checkpoints excluded from Git)
 │
 ├── data/
-│   └── (datasets excluded from Git)
 │
 ├── README.md
 └── .gitignore
