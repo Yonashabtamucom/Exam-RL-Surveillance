@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and generated data
+*.csv
+*.xlsx
+*.parquet
+data/
+datasets/
+
+# Model files and checkpoints
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
